@@ -1,7 +1,6 @@
-
 <h1 align="center">Hey there, I'm Roni Sarkar! 👋</h1>
 <p align="center">
-  <b>💻 MCA Student | Full-Stack Developer | Software Engineering Aspirant</b>
+  <b>💻 MCA Student | Full-Stack Web Developer | Web Dev Intern @ 3Skill</b>
 </p>
 
 <p align="center">
@@ -12,14 +11,16 @@
 
 ## 🚀 About Me
 
-- 🎓 MCA student with a strong focus on **Full-Stack Web Development**, **Software Engineering**, and **Modern Web Technologies**.  
-- 💻 Currently learning and building projects using the **MERN Stack** (**MongoDB, Express.js, React.js, Node.js**).  
-- 🔭 Working on **real-world web applications**, including chat systems, AI-powered projects, and scalable full-stack solutions.  
-- 🌐 Founder of **spechype.com**, a platform focused on gaming content, system requirements, and SEO-driven web publishing.  
-- ⚡ Skilled in **JavaScript**, **React.js**, **PHP**, **Tailwind CSS**, **Next.js**, and backend development fundamentals.  
-- 🛡️ Expanding knowledge in **Cybersecurity**, **Kali Linux**, and secure application development practices.  
-- 🎯 Focused on improving **DSA**, problem-solving ability, and interview-ready coding skills.  
-- 🚀 Passionate about building responsive, performance-optimized, and user-focused digital experiences.  
+- 🎓 MCA (1st Year) student at **Techno India University, West Bengal**, with a BCA degree completed prior.
+- 💼 Web Development Intern at **[3Skill](https://3skill.in)**, working with AWS and modern cloud-backed web stacks.
+- 🏆 **1st Place Winner, VIBE-ATHON 2026** — built **Read X**, an OCR/translation tool for handwritten regional Indian scripts, with team "Agentic Trio."
+- ⚡ Built a full HRMS solution in an 8-hour build during **Odoo Hackathon 2026**.
+- 🛠️ Primary stack: **Next.js**, **TypeScript**, **Tailwind CSS**, **shadcn/ui**, and **Supabase**.
+- 🌐 Founder of **[spechype.com](https://spechype.com)** — a gaming/PC system requirements platform with SEO-driven content.
+- 🎥 Runs two YouTube channels: **FairyFlare Tales** (kids' animation/storytelling) and **TrendFlicks** (entertainment).
+- 🧠 Self-taught developer who picked up JavaScript and full-stack fundamentals through storytelling and visual analogies.
+- 🔐 Continually expanding knowledge in **cybersecurity**, **DSA**, and secure application development.
+- 🤖 Participated in **e-Yantra Robotics Sprint I 2026**.
 
 ---
 
@@ -38,11 +39,11 @@
   <a href="mailto:ronisarkar10938@gmail.com">
     <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
   </a>
-  <a href="https://github.com/ronisarkar">
+  <a href="https://github.com/ronisarkar-official">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
   </a>
-  <a href="https://www.youtube.com/@skillglitch">
-    <img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"/>
+  <a href="https://spechype.com">
+    <img src="https://img.shields.io/badge/Spechype-6C5CE7?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Spechype"/>
   </a>
 </p>
 
@@ -50,7 +51,7 @@
 
 ## 🛠️ Tech Stack
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,php,mysql,react,tailwind,threejs,nodejs,nextjs,typescript,mongodb,express,supabase,sentry" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,nodejs,mongodb,supabase,php,mysql,threejs" />
 </p>
 
 ---
@@ -70,32 +71,24 @@
 
 ---
 
-## 📜 Quote of the Day
-<p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical" alt="Quote">
-</p>
+## 🎯 Featured Projects
 
----
-
-## 🎯 Current Projects
-
-- ✅ Completed a full-stack **Pixivo - A Creative Visual Sharing Platform** with  clean and engaging interface, users can
-explore, post, like, and comment on visual content  → [Live Demo](https://pixivo.vercel.app)  
-- 🧠 Practicing **Object-Oriented Programming** in **C++** with hands-on coding exercises.  
-- 🌐 Enhancing **Web Development** skills using **React.js**, **Tailwind CSS**, and **Node.js**.  
-- 🔐 Deep diving into **web security**: password hashing, form validation, and session control.  
-- 📝 Publishing tutorials and articles on **[SpecHype.com](https://www.spechype.com)** to help fellow learners.
+- 🥇 **Read X** — OCR/translation tool for handwritten regional Indian scripts. Next.js 15, TypeScript, Tailwind CSS, shadcn/ui, Supabase, ImageKit, Google Gemini 1.5 Flash, NextAuth.js. Winner, VIBE-ATHON 2026. → [Live Demo](https://readx-six.vercel.app)
+- 🏢 **HRMS Platform** — Built during Odoo Hackathon 2026 in a single 8-hour round. Next.js 15, TypeScript, Tailwind CSS v4, shadcn/ui, Supabase.[Live Demo](https://hr-management-system-tan.vercel.app/)
+- 🎨 **LayerLabs** — Browser-based graphic design editor. Next.js, Fabric.js, Radix UI, Framer Motion.[Live Demo](https://layerlabs.vercel.app/)
+- ✏️ **Doodl** — Real-time multiplayer drawing game. Next.js, Socket.io, TypeScript.[Live Demo](https://doodl.onrender.com/)
+- 🕹️ **Spechype** — Gaming/PC system requirements site with SEO-optimized content. → [spechype.com](https://spechype.com)
+- 🖼️ **Pixivo** — Full-stack visual sharing platform where users explore, post, like, and comment on visual content. → [Live Demo](https://pixivo.vercel.app)
 
 ---
 
 ## 🌱 Next Goals
 
-- ⚛️ Master advanced **React.js** (custom hooks, state management, reusable components).  
-- 🧩 Build RESTful APIs with **Node.js** and **Express.js**, including middleware and error handling.  
-- 🛡️ Implement secure **authentication systems** (JWT, OAuth2, session/cookie-based auth).  
-- 🎨 Add **interactive animations** and **motion UI** using libraries like **Framer Motion** and **GSAP**.  
-- 🚀 Optimize **spechype.com** for performance, mobile UX, and search engine visibility.   
-
+- 🚀 Launch the **LinkedIn Comment Generator** Chrome extension (Manifest V3, React popup, Gemini/OpenRouter integration) on the Chrome Web Store.
+- 🧩 Deepen backend skills with **Supabase**, RESTful API design, and secure authentication flows.
+- 🛡️ Strengthen **cybersecurity** fundamentals and apply them across personal projects.
+- 🤖 Progress further in **e-Yantra Robotics Sprint** challenges.
+- 🚀 Keep optimizing **spechype.com** for performance, mobile UX, and search visibility.
 
 ---
 
@@ -104,10 +97,7 @@ explore, post, like, and comment on visual content  → [Live Demo](https://pixi
   <img src="https://github-readme-streak-stats.herokuapp.com?user=ronisarkar-official&theme=radical&hide_border=true" alt="GitHub Streak" />
 </p>
 
-
-
 ---
 
 ## 🎉 Fun Fact
 > "Programming isn't about what you know; it's about what you can figure out." – Chris Pine
-
