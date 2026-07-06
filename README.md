@@ -59,8 +59,7 @@
 ## 📊 GitHub Stats
 <div align="center">
   
-  <img src="https://streak-stats.demolab.com?user=ronisarkar-official&theme=radical&hide_border=true" width="45%" />
-</div>
+[![GitHub Stats](https://github-stats-extended.vercel.app/api?username=ronisarkar-official&show_icons=true&include_all_commits=true&theme=github_dark)](https://github-stats-extended.vercel.app/api?username=ronisarkar-official&show_icons=true&include_all_commits=true&theme=github_dark)</div>
 
 <!--
   If you finish self-hosting your own instance (see setup steps discussed),
@@ -100,8 +99,7 @@
 
 ## 🔥 GitHub Streak
 <p align="center">
-<img src="https://streak-stats.demolab.com?user=ronisarkar-official&theme=highcontrast&hide_border=true" alt="GitHub Streak" />
-</p>
+<img src="https://github-readme-streak-stats-rho.vercel.app?user=ronisarkar-official&theme=transparent&hide_border=true" alt="GitHub Streak" /></p>
 
 ---
 
