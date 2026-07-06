@@ -58,9 +58,15 @@
 
 ## 📊 GitHub Stats
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=ronisarkar-official&show_icons=true&theme=radical&hide_border=true&count_private=true" width="45%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ronisarkar-official&layout=compact&theme=radical&hide_border=true" width="45%" />
+  
+  <img src="https://streak-stats.demolab.com?user=ronisarkar-official&theme=radical&hide_border=true" width="45%" />
 </div>
+
+<!--
+  If you finish self-hosting your own instance (see setup steps discussed),
+  replace the two src domains above with your own deployment, e.g.:
+  https://github-readme-stats-ronisarkar.vercel.app/api?username=ronisarkar-official&show_icons=true&theme=radical&hide_border=true&count_private=true
+-->
 
 ---
 
@@ -74,9 +80,9 @@
 ## 🎯 Featured Projects
 
 - 🥇 **Read X** — OCR/translation tool for handwritten regional Indian scripts. Next.js 15, TypeScript, Tailwind CSS, shadcn/ui, Supabase, ImageKit, Google Gemini 1.5 Flash, NextAuth.js. Winner, VIBE-ATHON 2026. → [Live Demo](https://readx-six.vercel.app)
-- 🏢 **HRMS Platform** — Built during Odoo Hackathon 2026 in a single 8-hour round. Next.js 15, TypeScript, Tailwind CSS v4, shadcn/ui, Supabase.[Live Demo](https://hr-management-system-tan.vercel.app/)
-- 🎨 **LayerLabs** — Browser-based graphic design editor. Next.js, Fabric.js, Radix UI, Framer Motion.[Live Demo](https://layerlabs.vercel.app/)
-- ✏️ **Doodl** — Real-time multiplayer drawing game. Next.js, Socket.io, TypeScript.[Live Demo](https://doodl.onrender.com/)
+- 🏢 **HRMS Platform** — Built during Odoo Hackathon 2026 in a single 8-hour round. Next.js 15, TypeScript, Tailwind CSS v4, shadcn/ui, Supabase. [Live Demo](https://hr-management-system-tan.vercel.app/)
+- 🎨 **LayerLabs** — Browser-based graphic design editor. Next.js, Fabric.js, Radix UI, Framer Motion. [Live Demo](https://layerlabs.vercel.app/)
+- ✏️ **Doodl** — Real-time multiplayer drawing game. Next.js, Socket.io, TypeScript. [Live Demo](https://doodl.onrender.com/)
 - 🕹️ **Spechype** — Gaming/PC system requirements site with SEO-optimized content. → [spechype.com](https://spechype.com)
 - 🖼️ **Pixivo** — Full-stack visual sharing platform where users explore, post, like, and comment on visual content. → [Live Demo](https://pixivo.vercel.app)
 
@@ -94,7 +100,7 @@
 
 ## 🔥 GitHub Streak
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com?user=ronisarkar-official&theme=radical&hide_border=true" alt="GitHub Streak" />
+<img src="https://streak-stats.demolab.com?user=ronisarkar-official&theme=highcontrast&hide_border=true" alt="GitHub Streak" />
 </p>
 
 ---
