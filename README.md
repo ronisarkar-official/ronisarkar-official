@@ -18,7 +18,6 @@
 - 😊 Built **Open Smile** for AI Unleashed — a gamified smile-recognition platform using MediaPipe, FastAPI, and Supabase with a neubrutalism design system; well-received by judges, sponsors, and seniors alike.
 - 🧩 Planning to compete in **AKI HACKS** (12-hour open-innovation hackathon) with a Civic Issue Reporter concept — citizens photograph problems, AI fills in details, reports appear on a live public map.
 - 🛠️ Primary stack: **Next.js 15**, **TypeScript**, **Tailwind CSS v4**, **shadcn/ui (radix-nova)**, **Supabase**.
-- 🌐 Founder of **[spechype.com](https://spechype.com)** — a gaming/PC system requirements platform with SEO-driven content.
 - 🎥 Runs **SkillGlitch** — a YouTube channel covering gaming and coding content.
 - 🔐 Actively learning **cybersecurity**, **DSA**, and **secure application design**.
 - 🤖 Participated in **e-Yantra Robotics Sprint I 2026** at IIT Bombay.
