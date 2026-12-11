@@ -103,10 +103,11 @@
 ---
 
 ## 🔥 GitHub Streak
-
-<p align="center">
-  <img src="https://github-readme-streak-stats-rho.vercel.app?user=ronisarkar-official&theme=transparent&hide_border=true" alt="GitHub Streak" />
-</p>
+<div align= "center">
+  
+  [![GitHub Streak](https://github-readme-streak-stats-rho.vercel.app?user=ronisarkar-official&theme=github-dark-blue&hide_border=true)](https://git.io/streak-stats)
+  
+</div>
 
 ---
 
